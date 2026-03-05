@@ -1,0 +1,13 @@
+table{
+background-color: rgb(0, 139, 127);
+width: 100%;
+}
+.btnAdd{
+    background-color: chartreuse;
+}
+.btnEdit{
+    background-color: rgb(170, 135, 9);
+}
+.btnDelete{
+    background-color: rgb(140, 12, 12);
+}
